@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="elginGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DF9B" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9A7620" />
+    </linearGradient>
+    <radialGradient id="elginGlow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1A1710" />
+      <stop offset="100%" stop-color="#07070A" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#elginGlow)" />
+  <rect
+    x="52"
+    y="52"
+    width="408"
+    height="408"
+    rx="64"
+    fill="none"
+    stroke="url(#elginGold)"
+    stroke-width="10"
+  />
+  <path
+    d="M174 148h164v38H218v52h104v36H218v54h124v38H174z"
+    fill="url(#elginGold)"
+  />
+  <rect x="336" y="148" width="14" height="14" transform="rotate(45 343 155)" fill="#F2DF9B" />
+</svg>
